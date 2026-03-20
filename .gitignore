@@ -1,0 +1,41 @@
+# Entorno virtual
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Build / distribución
+build/
+dist/
+*.egg-info/
+
+# Archivos de entorno
+.env.local
+.env.development
+.env.production
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pygame (opcional logs/config)
+pygame.log
